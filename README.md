@@ -31,14 +31,35 @@ A lo largo del bootcamp iré trabajando con:
 ## 📂 Estructura del proyecto
 
 ```text
-00-html-css
-01-javascript
-02-react
-04-node
-05-typescript
-06-sql
-07-ci-cd
-08-docker
+
+.
+
+├── 00-html-css
+
+├── 01-javascript
+
+├── 02-react-cdn-version
+
+├── 02-react
+
+├── 03-router-and-zustand
+
+├── 04-express
+
+├── 04-node
+
+├── 05-testing
+
+├── 06-typescript
+
+├── 07-inteligencia-artificial
+
+├── 08-sql
+
+├── 09-ci-cd
+
+└── 10-docker
+
 ```
 
 ---
